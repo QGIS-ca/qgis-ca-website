@@ -51,7 +51,6 @@ btnLang.addEventListener('click', function () {
   setLang(document.documentElement.lang === 'en' ? 'fr' : 'en');
 });
 
-/*
 // Poster modal (opens only when the button is clicked)
 const modal = document.getElementById('poster-modal');
 const posterImg = document.getElementById('poster-img');
@@ -60,14 +59,14 @@ const closeBtn = document.getElementById('close-poster');
 
 if (modal && posterImg && openBtn && closeBtn) {
   const posterSrc = {
-    en: './images/QGIS_Canada_meeting_affiche_courriel_horizontal_EN.jpg',
-    fr: './images/QGIS_Canada_rencontre_affiche_courriel_horizontal_FR.jpg'
+    en: './images/QGIS-Canada-UQAM-group-photo-2026-11-17.jpg',
+    fr: './images/QGIS-Canada-UQAM-group-photo-2026-11-17.jpg'
   };
 
   function updatePoster() {
     const lang = document.documentElement.lang || 'en';
     posterImg.src = posterSrc[lang] || posterSrc.en;
-    posterImg.alt = lang === 'fr' ? 'Affiche QGIS Day' : 'QGIS Day poster';
+    posterImg.alt = lang === 'fr' ? 'Photo de groupe' : 'Group photo';
   }
 
   function openModal() {
@@ -99,4 +98,3 @@ if (modal && posterImg && openBtn && closeBtn) {
 } else {
   console.warn('Poster modal elements missing – check that #poster-modal, #poster-img, #open-poster and #close-poster exist in the HTML.');
 }
-*/
