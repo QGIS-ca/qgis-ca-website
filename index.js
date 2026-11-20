@@ -51,6 +51,7 @@ btnLang.addEventListener('click', function () {
   setLang(document.documentElement.lang === 'en' ? 'fr' : 'en');
 });
 
+/*
 // Poster modal (opens only when the button is clicked)
 const modal = document.getElementById('poster-modal');
 const posterImg = document.getElementById('poster-img');
@@ -98,3 +99,4 @@ if (modal && posterImg && openBtn && closeBtn) {
 } else {
   console.warn('Poster modal elements missing – check that #poster-modal, #poster-img, #open-poster and #close-poster exist in the HTML.');
 }
+*/
